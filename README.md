@@ -1,6 +1,6 @@
 # kiler-media
 
-Kiler uygulamasının tarif fotoğrafları. Yalnızca görseller ve `manifest.json` burada durur; uygulama kodu ayrı ve gizli bir depodadır.
+Ocakbaşı (eski adıyla Kiler) uygulamasının tarif fotoğrafları. Yalnızca görseller ve `manifest.json` burada durur; uygulama kodu ayrı ve gizli bir depodadır.
 
 - `r/<tarif-slug>/kapak.webp` – tarif kapağı (en fazla 1200 px)
 - `r/<tarif-slug>/kart.webp` – liste kartı (480 px)
